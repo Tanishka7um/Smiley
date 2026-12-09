@@ -22,11 +22,67 @@ Use CSS to create an attractive webpage and properly align the Canvas.
 Validate the HTML and CSS code and execute the web application in Localhost.
 
 ## PROGRAM
+```
+<html>
+<head>
+<title>Smiley</title>
+<style>
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: aquamarine;
+  }
+  canvas { background: white; border: 1px solid black; border-radius: 6px; }
+</style>
+</head>
+<body>
+<h1>TANISHKA U.M (26018790)</h1>
+<canvas id="Canvas" width="400" height="400"></canvas>
+
+<script>
+  var ctx = document.getElementById("Canvas").getContext("2d");
+
+  
+  ctx.beginPath();
+  ctx.arc(200, 200, 150, 0, Math.PI * 2);
+  ctx.fillStyle = "lime";
+  ctx.fill();
+  ctx.lineWidth = 6;
+  ctx.strokeStyle = "black";
+  ctx.stroke();
+
+  
+  ctx.beginPath();
+  ctx.arc(150, 160, 14, 0, Math.PI * 2);
+  ctx.fillStyle = "black";
+  ctx.fill();
 
 
+  ctx.beginPath();
+  ctx.arc(250, 160, 14, 0, Math.PI * 2);
+  ctx.fillStyle = "black";
+  ctx.fill();
 
+ 
+  ctx.beginPath();
+  ctx.arc(200, 230, 70, 0, Math.PI);
+  ctx.closePath();
+  ctx.fillStyle = "red";
+  ctx.fill();
+  ctx.lineWidth = 6;
+  ctx.lineJoin = "round";
+  ctx.stroke();
+</script>
+</body>
+</html>
+```
 ## OUTPUT
-
+![alt text](image-1.png)
+![alt text](image.png)
 
 
 ## RESULT
